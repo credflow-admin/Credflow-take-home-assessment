@@ -1,7 +1,7 @@
 class Header {
   constructor(page) {
     this.page = page;
-    this.cartBadge = page.getByTestId('shopping-cart-badge');
+    this.cartBadge = page.getByTestId('cart-badge');
     this.cartLink = page.getByTestId('shopping-cart-link');
   }
 
